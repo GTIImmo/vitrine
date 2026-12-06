@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T05:48:37Z",
+  "generatedAt": "2026-12-06T05:43:40Z",
   "items": [
     {
       "id": "HEKTOR_46053",
@@ -84,35 +84,6 @@
       "terrasse": 1
     },
     {
-      "id": "HEKTOR_62774",
-      "ref": "18836",
-      "agence": "Groupe GTI Firminy TEL : 04 77 06 20 20",
-      "title": "TEST C4 du 25-08 Villa Bellecour",
-      "nature": "Villa",
-      "propertyType": "Villa",
-      "city": "Saint-Étienne 42000",
-      "postalCode": "42000",
-      "price": 0.0,
-      "surface": 300,
-      "rooms": 8,
-      "bedrooms": 4,
-      "offerType": "0",
-      "status": "2",
-      "state": "Sous offre",
-      "photos": [
-        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/3828957/3ef137a0-abd4-4f96-b7c7-f95968c92347/w400.jpg"
-      ],
-      "url": "https://gti-immobilier.fr/admin/pdf.php?lang=fr&idann=62774&fiche_type=visite&pdf_orientation=P&pdf_template=1",
-      "appointmentUrl": "https://gtiimmo.github.io/vitrine/rdv/index.html?ref=62774",
-      "qrUrl": "https://api.qrserver.com/v1/create-qr-code/?size=220x220&data=https%3A%2F%2Fgtiimmo.github.io%2Fvitrine%2Frdv%2Findex.html%3Fref%3D62774",
-      "updatedAt": "2026-12-04 16:32:05",
-      "phone": "04 77 06 20 20",
-      "weight": 0,
-      "terrain": 1600,
-      "parkingInterieur": 1,
-      "terrasse": 1
-    },
-    {
       "id": "HEKTOR_62382",
       "ref": "18657",
       "agence": "Groupe GTI Issoire TEL : 09 73 31 03 39 NEGOCIATEUR EN CHARGE DU BIEN : Elodie POUGET TEL : 0765890465",
@@ -130,12 +101,11 @@
       "state": "Actif",
       "photos": [
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1388344/b0546525-379c-44a2-ae3f-bf4c2d312021/w1600.jpg",
-        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1388344/d74d3617-115f-4b37-85df-4908cce6448d/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1388344/ecd688e5-e1bb-4de9-9457-b88e98aa4782/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1388344/01feea69-79e5-42a6-8753-073780817766/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1388344/6a977337-2c84-4f0c-8975-8d5146c66cb1/w1600.jpg",
-        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1388344/56cfb45a-eeb3-4e81-bfcd-81033e4e156f/w1600.jpg",
-        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1388344/3aa4b125-5d28-4c86-a65d-2731d99329b7/w1600.jpg"
+        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1388344/3aa4b125-5d28-4c86-a65d-2731d99329b7/w1600.jpg",
+        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1388344/56cfb45a-eeb3-4e81-bfcd-81033e4e156f/w1600.jpg"
       ],
       "url": "https://gti-immobilier.fr/admin/pdf.php?lang=fr&idann=62382&fiche_type=visite&pdf_orientation=P&pdf_template=1",
       "appointmentUrl": "https://gtiimmo.github.io/vitrine/rdv/index.html?ref=62382",
@@ -199,7 +169,6 @@
       "state": "Actif",
       "photos": [
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/5701205/f1496f6b-4b31-4336-ac7a-494d4c813359/w1600.jpg",
-        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/5701205/ff5a7f91-b972-42e4-8a7c-7bdcda35d9a2/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/5701205/b908d08f-d017-4b07-8acb-c9be00cb2a98/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/5701205/9498469b-ea45-43fc-ac53-439a35564df8/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/5701205/17b049d7-e3b9-47d7-a15d-8f4253f54c6b/w1600.jpg",
@@ -217,7 +186,8 @@
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/5701205/a2ae95ee-6e82-4c50-8731-2d8550e6f322/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/5701205/73989c08-e0ab-498c-b171-dfa8ef11affa/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/5701205/c6674aec-fa23-41f8-a364-02390031154a/w1600.jpg",
-        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/5701205/97c8ae4b-6325-4137-8969-b5fece512b10/w1600.jpg"
+        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/5701205/97c8ae4b-6325-4137-8969-b5fece512b10/w1600.jpg",
+        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/5701205/88e64c97-486c-4e7d-bf71-796e7e244316/w1600.jpg"
       ],
       "url": "https://gti-immobilier.fr/admin/pdf.php?lang=fr&idann=62935&fiche_type=visite&pdf_orientation=P&pdf_template=1",
       "appointmentUrl": "https://gtiimmo.github.io/vitrine/rdv/index.html?ref=62935",
@@ -249,23 +219,18 @@
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/6242839/97057e31-c3fe-4857-a694-7f2ef87bb9bf/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/6242839/7e8ee8b4-afb6-419c-898e-e96dbd6af68a/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/6242839/def81d36-ec19-4374-ae2f-13930deca7f4/w1600.jpg",
-        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/6242839/45cf0a52-3eda-4a1c-9d73-ca21292e1b19/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/6242839/a4c71680-552e-4749-bc59-09711c7ed516/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/6242839/40ee1d33-a8c3-4827-9563-585ea5d29f6d/w1600.jpg",
-        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/6242839/dba96e56-1347-4c75-9459-832c485a4c91/w1600.jpg",
-        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/6242839/1d01e2dc-0ff9-4f4e-b7f9-d06fb8d58715/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/6242839/743a8ce4-9c32-4595-8481-f8534251e859/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/6242839/bb9832bc-7e4f-497c-9315-0760dcb640aa/w1600.jpg",
-        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/6242839/bfa77b35-4b8a-44fd-bf13-cba0e6f36889/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/6242839/13a35070-47ff-4bcd-ac03-a7033dd83ead/w1600.jpg",
-        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/6242839/882930d2-997c-470f-a0ad-2728a9084ab8/w1600.jpg",
-        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/6242839/2a6baa2d-693f-4b24-8106-7babbe6e9553/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/6242839/f6345010-af67-4e60-bc76-3ccdf9bf6ed4/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/6242839/bc148803-4ce6-4b69-af0f-4be0d113d5ba/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/6242839/c4047bfa-41c8-4b98-a95c-b705fab9ad85/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/6242839/7a982032-9aea-4235-afac-2dac1485a574/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/6242839/5d465a49-9730-4aed-9f30-a039c8826ce6/w1600.jpg",
-        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/6242839/59308562-9458-4976-8553-7bd258cb98cf/w1600.jpg"
+        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/6242839/59308562-9458-4976-8553-7bd258cb98cf/w1600.jpg",
+        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/6242839/defc0331-cbed-43c0-a8c2-fc79a7354154/w1600.jpg"
       ],
       "url": "https://gti-immobilier.fr/admin/pdf.php?lang=fr&idann=62986&fiche_type=visite&pdf_orientation=P&pdf_template=1",
       "appointmentUrl": "https://gtiimmo.github.io/vitrine/rdv/index.html?ref=62986",
