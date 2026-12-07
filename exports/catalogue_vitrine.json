@@ -1,6 +1,35 @@
 {
-  "generatedAt": "2026-12-06T05:43:40Z",
+  "generatedAt": "2026-12-07T05:46:43Z",
   "items": [
+    {
+      "id": "HEKTOR_62774",
+      "ref": "18836",
+      "agence": "Groupe GTI Firminy TEL : 04 77 06 20 20",
+      "title": "TEST C4 du 25-08 Villa Bellecour",
+      "nature": "Villa",
+      "propertyType": "Villa",
+      "city": "Saint-Étienne 42000",
+      "postalCode": "42000",
+      "price": 0.0,
+      "surface": 300,
+      "rooms": 8,
+      "bedrooms": 4,
+      "offerType": "0",
+      "status": "2",
+      "state": "Sous offre",
+      "photos": [
+        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/3828957/3ef137a0-abd4-4f96-b7c7-f95968c92347/w400.jpg"
+      ],
+      "url": "https://gti-immobilier.fr/admin/pdf.php?lang=fr&idann=62774&fiche_type=visite&pdf_orientation=P&pdf_template=1",
+      "appointmentUrl": "https://gtiimmo.github.io/vitrine/rdv/index.html?ref=62774",
+      "qrUrl": "https://api.qrserver.com/v1/create-qr-code/?size=220x220&data=https%3A%2F%2Fgtiimmo.github.io%2Fvitrine%2Frdv%2Findex.html%3Fref%3D62774",
+      "updatedAt": "2026-12-06 18:44:37",
+      "phone": "04 77 06 20 20",
+      "weight": 0,
+      "terrain": 1600,
+      "parkingInterieur": 1,
+      "terrasse": 1
+    },
     {
       "id": "HEKTOR_46053",
       "ref": "VT9114",
