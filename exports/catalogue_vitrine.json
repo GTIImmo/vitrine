@@ -1,6 +1,35 @@
 {
-  "generatedAt": "2026-12-12T06:11:04Z",
+  "generatedAt": "2026-12-13T05:39:13Z",
   "items": [
+    {
+      "id": "HEKTOR_62774",
+      "ref": "18836",
+      "agence": "Groupe GTI Firminy TEL : 04 77 06 20 20",
+      "title": "TEST C4 du 25-08 Villa Bellecour",
+      "nature": "Villa",
+      "propertyType": "Villa",
+      "city": "Saint-Étienne 42000",
+      "postalCode": "42000",
+      "price": 0.0,
+      "surface": 300,
+      "rooms": 8,
+      "bedrooms": 4,
+      "offerType": "0",
+      "status": "2",
+      "state": "Sous offre",
+      "photos": [
+        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/3828957/3ef137a0-abd4-4f96-b7c7-f95968c92347/w400.jpg"
+      ],
+      "url": "https://gti-immobilier.fr/admin/pdf.php?lang=fr&idann=62774&fiche_type=visite&pdf_orientation=P&pdf_template=1",
+      "appointmentUrl": "https://gtiimmo.github.io/vitrine/rdv/index.html?ref=62774",
+      "qrUrl": "https://api.qrserver.com/v1/create-qr-code/?size=220x220&data=https%3A%2F%2Fgtiimmo.github.io%2Fvitrine%2Frdv%2Findex.html%3Fref%3D62774",
+      "updatedAt": "2026-12-12 11:59:10",
+      "phone": "04 77 06 20 20",
+      "weight": 0,
+      "terrain": 1600,
+      "parkingInterieur": 1,
+      "terrasse": 1
+    },
     {
       "id": "HEKTOR_59364",
       "ref": "EM71087",
@@ -18,20 +47,17 @@
       "status": "2",
       "state": "Actif",
       "photos": [
-        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1386780/3a7a73fb-893d-49b0-8af6-d5a048e49ae7/w1600.jpg",
+        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1386780/cbdd4cc4-c04c-4278-b9df-168df2085799/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1386780/c7876d96-f038-4a1e-9d77-2664b952544f/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1386780/9bd35c74-918e-4652-a196-0af2330245c2/w1600.jpg",
-        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1386780/cbdd4cc4-c04c-4278-b9df-168df2085799/w1600.jpg",
-        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1386780/fbcc1de4-814e-4ca5-814f-60999f6cd98d/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1386780/72fcc187-ee31-461c-bb4e-bdd7169f9266/w1600.jpg",
+        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1386780/fbcc1de4-814e-4ca5-814f-60999f6cd98d/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1386780/0a59b3af-58ed-41cd-8c5d-990f55bd896e/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1386780/e00b077d-27bd-4138-9d57-a6b03c99ad3a/w1600.jpg",
-        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1386780/6c47a7ca-f8d8-4ad5-a61c-eb15c7e3c1cd/w1600.jpg",
-        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1386780/6a2fa130-3333-4d07-a026-5e0fa18c759d/w1600.jpg",
+        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1386780/3a7a73fb-893d-49b0-8af6-d5a048e49ae7/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1386780/7c7c827d-60ba-4064-abd8-58670880b362/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1386780/f9011d6c-81ea-4817-8621-89adcd294008/w1600.jpg",
-        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1386780/54ece9c7-3864-45b2-8928-46d91fe7225d/w1600.jpg",
-        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1386780/bfc7c16b-52bf-4ba0-8e8a-85b56c00da11/w1600.jpg"
+        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1386780/54ece9c7-3864-45b2-8928-46d91fe7225d/w1600.jpg"
       ],
       "url": "https://gti-immobilier.fr/admin/pdf.php?lang=fr&idann=59364&fiche_type=visite&pdf_orientation=P&pdf_template=1",
       "appointmentUrl": "https://gtiimmo.github.io/vitrine/rdv/index.html?ref=59364",
