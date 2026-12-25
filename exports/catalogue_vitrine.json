@@ -1,6 +1,39 @@
 {
-  "generatedAt": "2026-12-24T05:45:27Z",
+  "generatedAt": "2026-12-25T05:51:49Z",
   "items": [
+    {
+      "id": "HEKTOR_62408",
+      "ref": "V820062408",
+      "agence": "Groupe GTI COURPIERE TEL : 09 88 09 39 12 NEGOCIATEUR EN CHARGE DU BIEN : Christine BRAVARD TEL : 0630166025",
+      "title": "Maison de 125m² + grange + terrain",
+      "nature": "Maison",
+      "propertyType": "Maison",
+      "city": "Aubusson-d'Auvergne 63120",
+      "postalCode": "63120",
+      "price": 59000.0,
+      "surface": 126,
+      "rooms": 5,
+      "bedrooms": 4,
+      "offerType": "0",
+      "status": "2",
+      "state": "Sous compromis",
+      "photos": [
+        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1388373/39bd4c90-326d-4b80-90ce-e25092293905/w1600.jpg",
+        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1388373/3d10549d-4018-40bc-b81e-3d5be9b46c15/w1600.jpg",
+        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1388373/f60325f6-c1bc-41eb-8bb9-edc5b91ff933/w1600.jpg",
+        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1388373/e9692896-c04d-4547-b173-7ab94fae897f/w1600.jpg",
+        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1388373/0d35872b-7b53-44ec-aa5e-1b9e9c6eae9c/w1600.jpg",
+        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1388373/c277a720-2fdd-42cc-abd5-8eb202778195/w1600.jpg"
+      ],
+      "url": "https://gti-immobilier.fr/admin/pdf.php?lang=fr&idann=62408&fiche_type=visite&pdf_orientation=P&pdf_template=1",
+      "appointmentUrl": "https://gtiimmo.github.io/vitrine/rdv/index.html?ref=62408",
+      "qrUrl": "https://api.qrserver.com/v1/create-qr-code/?size=220x220&data=https%3A%2F%2Fgtiimmo.github.io%2Fvitrine%2Frdv%2Findex.html%3Fref%3D62408",
+      "updatedAt": "2026-12-24 13:46:22",
+      "phone": "0630166025",
+      "weight": 0,
+      "terrain": 323,
+      "parkingInterieur": 1
+    },
     {
       "id": "HEKTOR_26299",
       "ref": "18753",
@@ -18,9 +51,10 @@
       "status": "2",
       "state": "Actif",
       "photos": [
-        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1353649/46b9a778-87a1-4685-bf86-48c4105774e4/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1353649/9c27d957-f700-47a7-a223-626fe8598791/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1353649/46e73f30-7f6b-46d6-8354-1103c50b9d66/w1600.jpg",
+        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1353649/c77bc249-c5c1-4824-9f89-01d40749e23a/w1600.jpg",
+        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1353649/46b9a778-87a1-4685-bf86-48c4105774e4/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1353649/d65c0980-2e99-46ba-ae52-c6e616d5d33e/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1353649/ad844522-7eea-432a-91e5-29f0b20e5e68/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1353649/0ad67eec-05e3-4f0a-8c4f-bb3b8b6a06f5/w1600.jpg",
@@ -59,10 +93,10 @@
       "status": "2",
       "state": "Actif",
       "photos": [
-        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1386702/c95e321a-3a8b-43dc-ae4a-88ab07691a52/w1600.jpg",
+        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1386702/60c0d95d-48be-48e0-920a-c8d3863373cc/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1386702/a6e48339-b100-4300-ad9c-820fbb081e5d/w1600.jpg",
-        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1386702/988c3b07-cc51-4ce1-9486-d036bef188c2/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1386702/56dbe304-6c9f-47f0-a505-94d06c69069b/w1600.jpg",
+        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1386702/c95e321a-3a8b-43dc-ae4a-88ab07691a52/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1386702/2ac2dd6c-2eec-410f-891a-c488ede21bf8/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1386702/93b5c6d8-4e33-4f44-bb86-d2f424d4a27d/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1386702/8d8ae8f8-e204-43a1-a416-b0481ae2bdfa/w1600.jpg",
@@ -102,16 +136,18 @@
       "status": "2",
       "state": "Actif",
       "photos": [
-        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1387399/b7a67a3f-34dc-4bac-ab21-0edfa5210b87/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1387399/bf565785-dfa4-466d-b970-98d25c13d1ed/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1387399/10133c63-3395-4561-b4fb-6bff588649f7/w1600.jpg",
-        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1387399/587caf01-89ac-4195-96bd-e2db40b3a7fc/w1600.jpg",
+        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1387399/b7a67a3f-34dc-4bac-ab21-0edfa5210b87/w1600.jpg",
+        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1387399/268d8ea8-c22c-4ccd-874f-517275b74b08/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1387399/5c1ccefd-38a0-47cb-9f39-81fb7b9669ea/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1387399/35d16ab5-de05-4332-ba8d-607e3adb4b8d/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1387399/4aac24d8-667a-4730-b6b7-66cf0adc2a4a/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1387399/3200bfd6-9471-4696-bd31-015a490bb575/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1387399/11f7f75b-8290-4329-a3df-042d884560e3/w1600.jpg",
-        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1387399/2211f7c0-9303-4eb6-a637-8c8d8d7a2645/w1600.jpg"
+        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1387399/587caf01-89ac-4195-96bd-e2db40b3a7fc/w1600.jpg",
+        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1387399/2211f7c0-9303-4eb6-a637-8c8d8d7a2645/w1600.jpg",
+        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1387399/95f9b178-85e4-4fe7-8f79-932eca71942f/w1600.jpg"
       ],
       "url": "https://gti-immobilier.fr/admin/pdf.php?lang=fr&idann=61455&fiche_type=visite&pdf_orientation=P&pdf_template=1",
       "appointmentUrl": "https://gtiimmo.github.io/vitrine/rdv/index.html?ref=61455",
@@ -193,7 +229,8 @@
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/6242838/b3dfad4f-fefe-4d5c-88d2-cb823198ab57/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/6242838/02dc2cf1-c5ee-4cef-8482-8161c7611141/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/6242838/a9094a3a-21f6-4075-8543-87d21f41bcad/w1600.jpg",
-        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/6242838/0d8f920b-6355-46db-b5c0-c893864f07a4/w1600.jpg"
+        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/6242838/0d8f920b-6355-46db-b5c0-c893864f07a4/w1600.jpg",
+        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/6242838/ae594b67-a112-4c56-a35a-feecd361dff1/w1600.jpg"
       ],
       "url": "https://gti-immobilier.fr/admin/pdf.php?lang=fr&idann=62985&fiche_type=visite&pdf_orientation=P&pdf_template=1",
       "appointmentUrl": "https://gtiimmo.github.io/vitrine/rdv/index.html?ref=62985",
@@ -221,6 +258,7 @@
       "status": "2",
       "state": "Actif",
       "photos": [
+        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/7589217/e93c4ddc-404f-4882-8113-2b0ac5b1ba3a/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/7589217/ef91b310-796a-46bc-b9f0-1a4bebcbc6db/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/7589217/639c3f12-8da4-496a-883a-4e3336ff225b/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/7589217/b7b4d5fe-7be0-4603-8617-19c351afaf3e/w1600.jpg",
@@ -239,8 +277,7 @@
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/7589217/5c3edc9b-ae5c-431b-9855-cb0826c41b92/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/7589217/a91ec4c7-fe62-4c2b-9643-e6abcc93faa3/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/7589217/bf037d80-e3af-4675-8576-9a5a2a346bba/w1600.jpg",
-        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/7589217/d7ea9e64-e7ff-4550-b095-ac64211b79e1/w1600.jpg",
-        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/7589217/9ec2efea-6952-4abc-82eb-23b9df4d7a4a/w1600.jpg"
+        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/7589217/d7ea9e64-e7ff-4550-b095-ac64211b79e1/w1600.jpg"
       ],
       "url": "https://gti-immobilier.fr/admin/pdf.php?lang=fr&idann=63232&fiche_type=visite&pdf_orientation=P&pdf_template=1",
       "appointmentUrl": "https://gtiimmo.github.io/vitrine/rdv/index.html?ref=63232",
@@ -271,7 +308,6 @@
       "photos": [
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/7589327/617575f7-815d-4a78-b5ec-a4e73f4e45e0/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/7589327/60c14c71-acc4-45be-8b50-4568d6471784/w1600.jpg",
-        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/7589327/b183ed7a-ae94-4a4b-8ce0-7228e2342732/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/7589327/8d795b14-a650-4b9d-941a-03d7c6c0e5d8/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/7589327/135eff53-baca-43a9-aeed-ec4e52721ff5/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/7589327/726aaaeb-4826-4c10-84a9-36e82dee1c0e/w1600.jpg",
@@ -279,7 +315,6 @@
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/7589327/0eeb066b-3802-4c83-9ab1-2652eab02e10/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/7589327/a61b5870-087f-43d6-be39-8327e42d1135/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/7589327/92920ec6-61e2-4db9-b424-098fc849c054/w1600.jpg",
-        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/7589327/922621a7-10d8-4bfc-bc7a-d49d891a6c3f/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/7589327/c96408b5-28d2-4ef0-b7b9-d04839c500f1/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/7589327/7f00d00c-36bc-4b37-92ab-9c1a03d043a6/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/7589327/cfc861a3-b0dc-4383-ba2c-5310c180fc95/w1600.jpg",
@@ -471,7 +506,6 @@
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/7589554/365295e2-ec78-4c3b-9ed4-cf92fbf324c6/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/7589554/cfbf1f5b-3ad1-44ca-b81e-99ef8e887a2d/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/7589554/d9675cfd-60af-4c36-8ccd-bf5cbcf9a2b7/w1600.jpg",
-        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/7589554/6f978775-f684-43e3-8a07-967f4dafd908/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/7589554/9fc861af-0afe-4305-8b87-484ecdddf8b5/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/7589554/91ded8e2-d17a-4535-8bff-f1b268953e94/w1600.jpg",
         "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/7589554/d730ff43-935d-48f3-b808-abe6d76e932f/w1600.jpg"
@@ -5762,39 +5796,6 @@
       "terrain": 1762,
       "parkingInterieur": 2,
       "terrasse": 1
-    },
-    {
-      "id": "HEKTOR_62408",
-      "ref": "V820062408",
-      "agence": "Groupe GTI COURPIERE TEL : 09 88 09 39 12 NEGOCIATEUR EN CHARGE DU BIEN : Christine BRAVARD TEL : 0630166025",
-      "title": "Maison de 125m² + grange + terrain",
-      "nature": "Maison",
-      "propertyType": "Maison",
-      "city": "Aubusson-d'Auvergne 63120",
-      "postalCode": "63120",
-      "price": 59000.0,
-      "surface": 126,
-      "rooms": 5,
-      "bedrooms": 4,
-      "offerType": "0",
-      "status": "2",
-      "state": "Sous offre",
-      "photos": [
-        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1388373/39bd4c90-326d-4b80-90ce-e25092293905/w1600.jpg",
-        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1388373/3d10549d-4018-40bc-b81e-3d5be9b46c15/w1600.jpg",
-        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1388373/f60325f6-c1bc-41eb-8bb9-edc5b91ff933/w1600.jpg",
-        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1388373/e9692896-c04d-4547-b173-7ab94fae897f/w1600.jpg",
-        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1388373/0d35872b-7b53-44ec-aa5e-1b9e9c6eae9c/w1600.jpg",
-        "https://dwaqxfrinihnychuoptk.supabase.co/storage/v1/object/public/gti-photo/1388373/c277a720-2fdd-42cc-abd5-8eb202778195/w1600.jpg"
-      ],
-      "url": "https://gti-immobilier.fr/admin/pdf.php?lang=fr&idann=62408&fiche_type=visite&pdf_orientation=P&pdf_template=1",
-      "appointmentUrl": "https://gtiimmo.github.io/vitrine/rdv/index.html?ref=62408",
-      "qrUrl": "https://api.qrserver.com/v1/create-qr-code/?size=220x220&data=https%3A%2F%2Fgtiimmo.github.io%2Fvitrine%2Frdv%2Findex.html%3Fref%3D62408",
-      "updatedAt": "2026-11-23 14:30:02",
-      "phone": "0630166025",
-      "weight": 0,
-      "terrain": 323,
-      "parkingInterieur": 1
     },
     {
       "id": "HEKTOR_59500",
